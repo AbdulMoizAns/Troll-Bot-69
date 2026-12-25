@@ -48,7 +48,7 @@ Created by **Moiz bhai** (23) using **DeepSeek's thinking** and **Google AI Stud
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/troll-bot-69.git
+   git clone https://github.com/AbdulMoizAns/Troll-Bot-69.git
    cd troll-bot-69
    ```
 
